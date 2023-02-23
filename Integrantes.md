@@ -1,7 +1,7 @@
-[Guilherme Vieira](https://github.com/guilhermevieirasilvagoncalves)           |  [Kenzo Sugai](https://github.com/Kenzo-Sugai)   |  [João Lucas Sinedrio](https://github.com/Sinedrio)
+[Guilherme Vieira](https://github.com/guilhermevieirasilvagoncalves)           |  [Kenzo Sugai](https://github.com/Kenzo-Sugai)   |  [João Lucas](https://github.com/Sinedrio)
 :-------------------------:|:-------------------------:|:-------------------------:|
 <img src="https://avatars.githubusercontent.com/u/88863957?v=4" alt="drawing" width="150"/>  |  <img src="https://avatars.githubusercontent.com/u/79611160?v=4" alt="drawing" width="150"/>  | <img src="https://avatars.githubusercontent.com/u/89816696?v=4" alt="drawing" width="150"/> 
-22.121.025-5 | 22.121.005-7 | 22.121.047-9
+22.121.025-5 | 22.121.005-7 | 22.121.004-0
 
 ___
 ## Guilherme Vieira 
@@ -12,4 +12,4 @@ Estudante de Ciência da Computação pela FEI, desenvolvedor de software focado
 em áreas relacionadas a Engenharia de Software como Algoritmos e Arquitetura e também Ciência de Dados como Redes Neurais.
 
 
-## João Lucas Sinedrio 
+## João Lucas
