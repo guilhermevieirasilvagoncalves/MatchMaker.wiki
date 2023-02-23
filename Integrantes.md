@@ -13,3 +13,11 @@ em áreas relacionadas a Engenharia de Software como Algoritmos e Arquitetura e 
 
 
 ## João Lucas
+Estudante no 5° semestre de ciência da computação na FEI, Engenheiro de Software Júnior na Pagbank Pagseguro.
+Escopo na engenharia e arquitetura do projeto, expêriencia em desenvolvimento de Software Java e Kotlin com Spring Framework, assíncronas com o Kafka e banco de dados NoSQL e SQL, prezando a boa prática e performance da App;
+Integraçoẽs com softwares de observabilidade;
+Metodologias ágeis Scrum e Kanban; 
+Rotina de Deploy e qualidade, testes unitários e integrados; 
+Escalabilidade de ambiente Docker e Kubernetes;
+Além de experiência com a análise das aplicações de risco, atuando na disponibilidade e segurança das Apps;
+Versionamento de código Git e padrão Gitflow;
