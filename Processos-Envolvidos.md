@@ -6,7 +6,7 @@ O Cliente avalia o serviço prestado pela quadra.
 
 ## Agendamento de quadra
 
-Solicitação da quadra do proprietário pelo Cliente e, no final, o pagamento e a entrega do código de reserva. 
+Solicitação da quadra do proprietário pelo Cliente e, no final, o pagamento e a confirmação da reserva. 
 
-![Blank diagram](https://user-images.githubusercontent.com/79611160/224181686-2cacfeaf-4cea-40f8-8e1e-42fa682dcabe.png)
+![2](https://user-images.githubusercontent.com/79611160/225464578-baca8b15-7419-43df-8a1f-931cb941a897.png)
 
