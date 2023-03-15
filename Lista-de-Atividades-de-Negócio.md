@@ -1,16 +1,16 @@
 ## Cliente
-* Procurar e selecionar a quadra desejada com base em localização e preços
-* Fazer uma reserva online
-* Utilizar os serviços da quadra com respeito e cuidado
+* Procurar e selecionar a quadra desejada com base em localização, preços e fazer a reserva
+* Fazer um plano mensal com o MatchMaker e ter acessos exclusivos
+* Cancelar ou reagendar uma reserva já feita
+* Avaliação da qualidade da quadra e serviços
 ## Match Maker
-* Desenvolvimento de um sistema de reservas e gerenciamento de quadras
+* Informar quadras disponíveis a partir da localização provida pelo cliente
+* Garantir reservas e gerenciamento de quadras
 * Estabelecimento de parcerias com quadras esportivas para disponibilizar horários e preços especiais para seus clientes
 * Treinamento e capacitação dos colaboradores para garantir um bom atendimento ao cliente e eficiência no gerenciamento das quadras
-* Estabelecimento de parcerias com empresas de artigos esportivos para oferecer descontos exclusivos aos clientes.
+* Estabelecimento de parcerias com empresas de artigos esportivos para oferecer descontos exclusivos aos clientes
 ## Quadra
-* Registrar sua quadra na plataforma da empresa
+* Registrar sua quadra no MatchMaker
 * Manter a quadra em boas condições para os clientes
-* Disponibilizar horários e preços para a empresa e seus clientes
-* Aceitar reservas online e confirmá-las
-* Receber e atender os clientes de forma cordial e profissional.
+* Disponibilizar horários e preços para o MatchMaker
 
