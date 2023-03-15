@@ -11,7 +11,6 @@
 * Treinamento e capacitação dos colaboradores para garantir um bom atendimento ao cliente e eficiência no gerenciamento das quadras
 * Estabelecimento de parcerias com empresas de artigos esportivos para oferecer descontos exclusivos aos clientes
 ## Quadra
-* Registrar sua quadra no MatchMaker
 * Manter a quadra em boas condições para os clientes
 * Disponibilizar horários e preços para o MatchMaker
 * Monitorar e gerenciar as reservas, incluindo cancelamentos e reagendamentos
