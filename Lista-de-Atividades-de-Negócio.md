@@ -14,4 +14,4 @@
 * Manter a quadra em boas condições para os clientes
 * Disponibilizar horários e preços para o MatchMaker
 * Monitorar e gerenciar as reservas, incluindo cancelamentos e reagendamentos
-* Disponibilizar informações sobre eventos esportivos próximos, como torneios e campeonatos, para os clientes se inscreverem e participarem
+* Disponibilizar informações sobre eventos esportivos próximos, como torneios e campeonatos, para os clientes participarem
