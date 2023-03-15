@@ -7,7 +7,7 @@
 * Informar quadras disponíveis a partir da localização provida pelo cliente
 * Garantir reservas e gerenciamento de quadras
 * Estabelecimento de parcerias com quadras esportivas para disponibilizar horários e preços especiais para seus clientes
-* Disponibilizar planos mensais para exclusividades do nosso negócio
+* Oferecer planos mensais que proporcionam exclusividade em nossos serviços, permitindo que nossos clientes desfrutem de vantagens exclusivas e serviços personalizados
 * Treinamento e capacitação dos colaboradores para garantir um bom atendimento ao cliente e eficiência no gerenciamento das quadras
 * Estabelecimento de parcerias com empresas de artigos esportivos para oferecer descontos exclusivos aos clientes
 ## Quadra
