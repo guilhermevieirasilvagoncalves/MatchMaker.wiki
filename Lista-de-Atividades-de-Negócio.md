@@ -1,5 +1,4 @@
 ## Cliente
-* Criar uma conta no site ou aplicativo da empresa
 * Procurar e selecionar a quadra desejada com base em localização e preços
 * Fazer uma reserva online
 * Utilizar os serviços da quadra com respeito e cuidado
