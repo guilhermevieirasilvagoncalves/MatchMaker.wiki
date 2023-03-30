@@ -7,8 +7,7 @@ O Cliente avalia o serviço prestado pela quadra.
 ## Agendamento de quadra
 
 Solicitação da quadra do proprietário pelo Jogador e, no final, o pagamento e a confirmação da reserva. 
-
-![3](https://user-images.githubusercontent.com/79611160/225467019-6d702a9b-2c3a-47b1-8697-b7bc2b550179.png)
+![3](https://user-images.githubusercontent.com/79611160/228988070-bca52c1b-6e1e-45d6-a8e7-7ac97c6941e5.png)
 
 ## Ingressar em uma quadra já alugada
 
