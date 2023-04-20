@@ -15,3 +15,5 @@
 * [🛠️Protótipo](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Prototipagem-Transforma%C3%A7%C3%A3o-Digital)
 
 ***
+
+* [Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Casos-de-Uso)
