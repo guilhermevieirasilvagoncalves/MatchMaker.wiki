@@ -16,4 +16,4 @@
 
 ***
 
-* [Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Casos-de-Uso)
+* [Dicionário de Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Casos-de-Uso)
