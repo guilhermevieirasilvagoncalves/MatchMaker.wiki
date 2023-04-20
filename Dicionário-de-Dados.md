@@ -23,5 +23,3 @@
 | Atores | Caso | Descrição |
 | --- | --- | --- |
 | xxx | xxx | xxx |
-
-## Diagrama
