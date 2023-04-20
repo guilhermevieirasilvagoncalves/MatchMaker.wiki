@@ -6,7 +6,6 @@
 | --- | --- |
 | Cliente | xxx |
 | Proprietário | xxx |
-| Banco | xxx |
 
 ## Casos de Uso
 
