@@ -34,5 +34,5 @@ Ingressar um novo jogador em uma quadra já alugada e, no final, o pagamento e a
 
 ## Plano Mensal
 
-![7](https://user-images.githubusercontent.com/79611160/234385958-5fae227b-80f9-4054-8209-dcef5b9de17a.png)
+![7](https://user-images.githubusercontent.com/79611160/234386241-986dff66-dc83-4a76-919b-5207f0307c07.png)
 
