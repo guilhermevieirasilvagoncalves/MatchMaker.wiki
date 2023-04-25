@@ -3,7 +3,7 @@
 
 Cadastro do Cliente no Software
 
-![1](https://user-images.githubusercontent.com/79611160/234367293-09b845aa-0cb1-42ef-86ac-8278e626dc10.png)
+![1](https://user-images.githubusercontent.com/79611160/234369896-2234823f-b7a6-4833-a61a-bbd97f55e104.png)
 
 ## Cadastro Quadra
 
