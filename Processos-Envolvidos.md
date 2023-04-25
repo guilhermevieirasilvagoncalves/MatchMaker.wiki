@@ -1,3 +1,10 @@
+
+## Cadastro Cliente
+
+Cadastro do Cliente no Software
+
+![1](https://user-images.githubusercontent.com/79611160/234367293-09b845aa-0cb1-42ef-86ac-8278e626dc10.png)
+
 ## Avaliação dos Clientes
 
 O Cliente avalia o serviço prestado pela quadra.
