@@ -31,3 +31,8 @@ Ingressar um novo jogador em uma quadra já alugada e, no final, o pagamento e a
 ## Modificação de agendamento pelo cliente
 
 ![6](https://user-images.githubusercontent.com/79611160/225469318-4be692f8-b8e2-4c70-b2b7-871de6ad6e35.png)
+
+## Plano Mensal
+
+![7](https://user-images.githubusercontent.com/79611160/234385958-5fae227b-80f9-4054-8209-dcef5b9de17a.png)
+
