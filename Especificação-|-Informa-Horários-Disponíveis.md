@@ -1,8 +1,8 @@
 | | CSU 006 - Realiza Agendamento |  
 |:-: |:-:|
-| Atores | Cliente |
-| Sumário | Este caso de uso descreve o processo de um cliente realizando uma reserva de quadra através do sistema. | 
-| Pré-condições | Para que o cliente possa reservar uma quadra através do sistema, é necessário que ele esteja registrado e tenha feito o login. Além disso, o sistema precisa ter informações atualizadas sobre a disponibilidade das quadras.|
-| Pós-condições| A reserva da quadra é registrada no sistema e a disponibilidade da quadra é atualizada. Além disso, tanto o cliente quanto o dono da quadra são notificados da reserva. |
+| Atores | Proprietário |
+| Sumário | Este caso de uso descreve o processo do proprietário que irá disponibilizar os horários de funcionamento de sua Quadra. É necessário que ele especifique quantos horários disponíveis terá por dia e qual será o intervalo de tempo entre eles. |
+| Pré-condições | Para que o proprietário possa informar os horários disponíveis, é necessário que haja o cadastro da Quadra anteriormente. |
+| Pós-condições | Os horários são salvos no banco de dados, possibilitando que o Cliente verifique o horário ideal para a utilização da Quadra a partir dos horários disponíveis. |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão |
