@@ -18,7 +18,7 @@
 
 * [📓Dicionário de Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Dicion%C3%A1rio-de-Casos-de-Uso)
 * [📝Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Casos-de-Uso)
-* [CSU1]
+* [CSU1](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/CSU1)
 * [CSU2]
 * [CSU3]
 * [CSU4]
