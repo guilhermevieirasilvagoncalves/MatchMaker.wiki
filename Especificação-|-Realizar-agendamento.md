@@ -3,7 +3,7 @@
 | Atores | Cliente |
 | Sumário | Este caso de uso descreve o processo de um cliente realizando uma reserva de quadra através do sistema. | 
 | Pré-condições | Para que o cliente possa reservar uma quadra através do sistema, é necessário que ele esteja registrado e tenha feito o login. Além disso, o sistema precisa ter informações atualizadas sobre a disponibilidade das quadras.|
-| Pós-condições| A reserva da quadra é registrada no sistema e a disponibilidade da quadra é atualizada. Além disso, tanto o cliente quanto o dono da quadra são notificados da reserva. |
+| Pós-condições | A reserva da quadra é registrada no sistema e a disponibilidade da quadra é atualizada. Além disso, tanto o cliente quanto o dono da quadra são notificados da reserva. |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão |
 
@@ -30,11 +30,8 @@
 ### Fluxo Alternativo
 
 ```
-4.1 - Se não houver quadras disponíveis para o tipo de esporte selecionado, o sistema informa o cliente e o leva de volta ao passo 2 
-para selecionar um tipo de esporte diferente.
 
-5.1 - Se não houver dias ou horários disponíveis para as quadras selecionadas, o sistema informa o cliente e o leva de volta ao passo 2 
-para selecionar um tipo de esporte ou localização diferente.
+
 ```
 
 ***
@@ -43,4 +40,6 @@ para selecionar um tipo de esporte ou localização diferente.
 
 ```
 8.1 - Se houver um problema com o processamento do pagamento, o sistema informa o cliente e o leva de volta ao passo 8 para tentar novamente ou selecionar outro método de pagamento.
+4.1 - Se não houver quadras disponíveis para o tipo de esporte selecionado, o sistema informa o cliente e o leva de volta ao passo 2 
+para selecionar um tipo de esporte diferente.
 ```
