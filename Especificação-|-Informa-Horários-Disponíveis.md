@@ -9,7 +9,19 @@
 
 Fluxo Principal
 ```
-1. O Proprietário cadastra a Quadra no sistema.
-2. O Proprietário informa os horários para cada dia da semana.
-3. Para cada dia da semana, é necessário especificar o intervalo para cada horário.
+1. O Proprietário entra na parte de gestão de sua Quadra.
+2. O Proprietário, a partir de uma tabela pré-disponibilizada, seleciona os horários e intervalos que ele quer deixar disponível para cada dia da semana.
+3. Após ele selecionar, o sistema ele salva as informações.
+```
+
+Fluxo Alternativo
+```
+1. Caso o proprietário queira retirar um horário disponível previamente cadastrado, ele deve selecionar o horário em específico e retirar de disponível.
+2. O sistema salva as novas informações.
+```
+
+Fluxo de Exceção
+```
+1. Caso o proprietário tente informar um horário que já foi ocupado ou indisponível, o sistema deve barrar e alertar que é impossível realizar esta ação.
+2. O sistema não irá registrar a tentativa da ação de cadastrar um horário não disponível ou já ocupado.
 ```
