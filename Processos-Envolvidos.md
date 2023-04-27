@@ -32,7 +32,11 @@ Ingressar um novo jogador em uma quadra já alugada e, no final, o pagamento e a
 
 ![6](https://user-images.githubusercontent.com/79611160/225469318-4be692f8-b8e2-4c70-b2b7-871de6ad6e35.png)
 
+## Modificação do agendamento pelo proprietário
+
+![7](https://user-images.githubusercontent.com/79611160/235009597-5e3aa712-da26-49a8-b769-9b724637016a.png)
+
 ## Plano Mensal
 
-![7](https://user-images.githubusercontent.com/79611160/234386241-986dff66-dc83-4a76-919b-5207f0307c07.png)
+![8](https://user-images.githubusercontent.com/79611160/234386241-986dff66-dc83-4a76-919b-5207f0307c07.png)
 
