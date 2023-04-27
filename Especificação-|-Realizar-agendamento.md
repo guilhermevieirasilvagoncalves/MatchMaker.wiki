@@ -24,3 +24,23 @@
 10. O sistema confirma o pagamento e registra a reserva da quadra para o cliente.
 11. O sistema envia uma confirmação da reserva para o cliente e para o proprietário da quadra.
 ```
+
+***
+
+### Fluxo Alternativo
+
+```
+4.1 - Se não houver quadras disponíveis para o tipo de esporte selecionado, o sistema informa o cliente e o leva de volta ao passo 2 
+para selecionar um tipo de esporte diferente.
+
+5.1 - Se não houver dias ou horários disponíveis para as quadras selecionadas, o sistema informa o cliente e o leva de volta ao passo 2 
+para selecionar um tipo de esporte ou localização diferente.
+```
+
+***
+
+### Fluxo de Exceção
+
+```
+8.1 - Se houver um problema com o processamento do pagamento, o sistema informa o cliente e o leva de volta ao passo 8 para tentar novamente ou selecionar outro método de pagamento.
+```
