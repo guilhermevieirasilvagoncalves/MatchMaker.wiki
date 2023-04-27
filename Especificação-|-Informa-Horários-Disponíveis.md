@@ -6,3 +6,10 @@
 | Pós-condições | Os horários são salvos no banco de dados, possibilitando que o Cliente verifique o horário ideal para a utilização da Quadra a partir dos horários disponíveis. |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão |
+
+Fluxo Principal
+```
+1. O Proprietário cadastra a Quadra no sistema.
+2. O Proprietário informa os horários para cada dia da semana.
+3. Para cada dia da semana, é necessário especificar o intervalo para cada horário.
+```
