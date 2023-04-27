@@ -21,7 +21,7 @@
 
 ***
 
-* [CSU 001](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/CSU-001)
+* [📍Especificação CSU001 | Realizar assinatura de plano](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/CSU-001)
 * [📍Especificação CSU002 | Realizar agendamento](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Especifica%C3%A7%C3%A3o-%7C-Realizar-agendamento)
 * [CSU 003]
 * [CSU 004]
