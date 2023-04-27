@@ -18,8 +18,11 @@
 
 * [📓Dicionário de Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Dicion%C3%A1rio-de-Casos-de-Uso)
 * [📝Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Casos-de-Uso)
+
+***
+
 * [CSU 001](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/CSU-001)
-* [CSU 002]
+* [Especificação CSU002| Realizar agendamento](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Especifica%C3%A7%C3%A3o-%7C-Realizar-agendamento)
 * [CSU 003]
 * [CSU 004]
 * [CSU 005]
