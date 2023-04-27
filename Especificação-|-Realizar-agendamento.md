@@ -22,5 +22,5 @@
 8. Se a quadra estiver disponível, o sistema leva o cliente para a página de pagamento.
 9. O cliente efetua o pagamento da reserva.
 10. O sistema confirma o pagamento e registra a reserva da quadra para o cliente.
-11. O sistema envia uma confirmação da reserva para o cliente.
+11. O sistema envia uma confirmação da reserva para o cliente e para o proprietário da quadra.
 ```
