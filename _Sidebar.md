@@ -26,7 +26,7 @@
 * [CSU 003]
 * [CSU 004]
 * [CSU 005]
-* [CSU 006 - Informa Horários Disponíveis](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Especifica%C3%A7%C3%A3o-%7C-Informa-Hor%C3%A1rios-Dispon%C3%ADveis)
+* [📍Especificação CSU006 | Informa Horários Disponíveis](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Especifica%C3%A7%C3%A3o-%7C-Informa-Hor%C3%A1rios-Dispon%C3%ADveis)
 * [CSU 007]
 * [CSU 008]
 
