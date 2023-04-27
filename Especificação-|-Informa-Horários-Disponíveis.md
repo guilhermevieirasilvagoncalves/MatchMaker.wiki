@@ -1,4 +1,4 @@
-| | CSU 006 - Realiza Agendamento |  
+| | CSU 006 - Informa Horários Disponíveis |  
 |:-: |:-:|
 | Atores | Proprietário |
 | Sumário | Este caso de uso descreve o processo do proprietário que irá disponibilizar os horários de funcionamento de sua Quadra. É necessário que ele especifique quantos horários disponíveis terá por dia e qual será o intervalo de tempo entre eles. |
