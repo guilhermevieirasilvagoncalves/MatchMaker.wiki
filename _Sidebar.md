@@ -18,13 +18,13 @@
 
 * [📓Dicionário de Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Dicion%C3%A1rio-de-Casos-de-Uso)
 * [📝Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Casos-de-Uso)
-* [CSU1](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/CSU1)
-* [CSU2]
-* [CSU3]
-* [CSU4]
-* [CSU5]
-* [CSU6]
-* [CSU7]
-* [CSU8]
+* [CSU001](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/CSU1)
+* [CSU002]
+* [CSU003]
+* [CSU004]
+* [CSU005]
+* [CSU006](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/CSU-006)
+* [CSU007]
+* [CSU008]
 
 ***
