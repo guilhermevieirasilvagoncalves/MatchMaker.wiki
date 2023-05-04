@@ -19,10 +19,9 @@
 5. O sistema apresenta ao cliente uma lista de dias e horários disponíveis para as quadras selecionadas.
 6. O cliente seleciona o dia e horário que deseja reservar.
 7. O sistema confirma a disponibilidade da quadra no horário escolhido.
-8. Se a quadra estiver disponível, o sistema leva o cliente para a página de pagamento.
-9. O cliente efetua o pagamento da reserva.
-10. O sistema confirma o pagamento e registra a reserva da quadra para o cliente.
-11. O sistema envia uma confirmação da reserva para o cliente e para o proprietário da quadra.
+8. O sistema leva o cliente para a página de pagamento.
+9. O sistema confirma o pagamento e registra a reserva da quadra para o cliente.
+10. O sistema envia uma confirmação da reserva para o cliente e para o proprietário da quadra.
 ```
 
 ***
