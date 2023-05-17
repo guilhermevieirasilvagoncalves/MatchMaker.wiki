@@ -1,16 +1,23 @@
-[Figma](https://www.figma.com/file/ZR2kV8Bm5MLYQokGdlfAhm/MATCHMAKER?node-id=5-11&t=tBKpxsQ22yCWm5yO-0)
+### Telas iniciais
 
-### Telas Iniciais
-![image](https://user-images.githubusercontent.com/79611160/228989925-08b90261-0bc9-4ddf-b761-a9e02cd1ee91.png)
-![image](https://user-images.githubusercontent.com/79611160/228989934-02195d95-f39b-43bb-b5ae-4eb84293be33.png)
+![Página de Carregamento](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/e3bd75c7-7b4f-468a-9994-1ecf852aae83)
+![Manual](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/f53fa6da-86d2-4a79-b1f3-1fe64bd3e1fa)
+
+### Agendamento de Quadra
+
+<img width="436" alt="Página da Quadra (Cliente)" src="https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/26f16ee5-6bba-4214-9524-2e49faaf88f6">
+<img width="436" alt="Escolha de horários disponíveis" src="https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/fde25c35-aacb-481d-bef0-efdba50e1bd1">
+
+![Confirmação de Agendamento](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/07bd6596-6c8b-4b9b-8482-b435db492a1a)
 
 
-![image](https://user-images.githubusercontent.com/79611160/228989954-525875bd-3680-4ef9-9895-b1b42a0cd738.png)
-![image](https://user-images.githubusercontent.com/79611160/228989968-caf0586f-503e-42bf-8f34-cc3f9f54bcc5.png)
-![image](https://user-images.githubusercontent.com/79611160/228989974-b11d06c0-a439-4d22-8b84-16f560b2e215.png)
-![image](https://user-images.githubusercontent.com/79611160/228989986-c7457eba-32ba-46ad-a07b-885594ea16dc.png)
-![image](https://user-images.githubusercontent.com/79611160/228990011-20481c3d-256a-4d9e-b27b-b10633778e94.png)
-![image](https://user-images.githubusercontent.com/79611160/228990019-b25f797b-78a9-4497-9198-acfb94a7445f.png)
+### Gerenciamento da Quadra pelo Proprietário
+
+<img width="436" alt="Gerenciamento de Quadras (Proprietário)" src="https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/6c39b971-4aed-448b-a8d5-425ef83f56a4">
+<img width="436" alt="Página da Quadra (Proprietário)" src="https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/a581af79-331d-44ee-bb7e-1f2ee0acc8dc">
+<img width="436" alt="Gerenciar Agendamentos" src="https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/dd653680-812c-4fab-8ed0-6965fe5acd81">
+
 
 ### Avaliação do Cliente
-![iPhone 13 Pro Max - 8](https://user-images.githubusercontent.com/88863957/236878390-574280d1-2c53-43a0-80fe-a3582e2063b8.png)
+
+![Avaliação de Quadra (Cliente)](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/c4c57be3-0993-48fc-b97b-77037c521302)
