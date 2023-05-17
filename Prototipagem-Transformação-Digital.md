@@ -2,6 +2,7 @@
 
 ![Página de Carregamento](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/e3bd75c7-7b4f-468a-9994-1ecf852aae83)
 ![Manual](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/f53fa6da-86d2-4a79-b1f3-1fe64bd3e1fa)
+![image](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/1f7c96f2-7c15-47a8-b867-8b034a602b9a)
 
 ### Agendamento de Quadra
 
