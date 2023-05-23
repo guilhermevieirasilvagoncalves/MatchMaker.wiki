@@ -27,5 +27,5 @@ https://drive.google.com/file/d/13crdrM09LXJGyttPAaz80XJK2QP0nZEP/view?usp=shari
 | Protótipo | Desenvolvedor |  
 |:-: |:-:|
 | Tela inicial/Principal | João Lucas | 
-| Escolher Quadra/Horários e Avaliação | Guilherme Vieira |
+| Agendamento e Avaliação | Guilherme Vieira |
 | Gerenciar Quadra/Horários | Kenzo Sugai |
