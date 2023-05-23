@@ -23,3 +23,9 @@
 
 ![Avaliação de Quadra (Cliente)](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/88863957/c4c57be3-0993-48fc-b97b-77037c521302)
 https://drive.google.com/file/d/13crdrM09LXJGyttPAaz80XJK2QP0nZEP/view?usp=sharing
+
+| Protótipo | Desenvolvedor |  
+|:-: |:-:|
+| Tela inicial/Principal | João Lucas | 
+| Escolher Quadra/Horários e Avaliação | Guilherme Vieira |
+| Gerenciar Quadra/Horários | Kenzo Sugai |
