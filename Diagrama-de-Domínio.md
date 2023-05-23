@@ -4,3 +4,14 @@ Diagrama de Domínio
 
 # Classes
 
+| | Dicionário de Domínio |  
+|:-: |:-:|
+| Classes | Descrição |
+| Agendamento | |
+| Cliente | |
+| Confirmação | |
+| Horário | |
+| Pagamento | |
+| Proprietário | |
+| Quadra | |
+
