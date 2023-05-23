@@ -12,6 +12,7 @@ Diagrama de Domínio
 ### Agendamento
 
 | Atributos | Descrição |
+| --- |
 | x | x |
 
 ***
