@@ -5,6 +5,7 @@ Diagrama de Domínio
 # Dicionário de Domínio
 
 | Classes | Descrição |
+| :-: | :-: |
 | Agendamento | |
 | Cliente | |
 | Confirmação | |
