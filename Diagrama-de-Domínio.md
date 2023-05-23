@@ -12,40 +12,47 @@ Diagrama de Domínio
 ### Agendamento
 
 | Atributos | Descrição |
+| | |
 
 ***
 
 ### Cliente
 
 | Atributos | Descrição |
+| | |
 
 ***
 
 ### Confirmação
 
 | Atributos | Descrição |
+| | |
 
 ***
 
 ### Horário
 
 | Atributos | Descrição |
+| | |
 
 ***
 
 ### Pagamento
 
 | Atributos | Descrição |
+| | |
 
 ***
 
 ### Proprietário
 
 | Atributos | Descrição |
+| | |
 
 ***
 
 ### Quadra
 
 | Atributos | Descrição |
+| | |
 
