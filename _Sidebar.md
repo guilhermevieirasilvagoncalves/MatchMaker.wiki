@@ -28,4 +28,4 @@
 
 ***
 
-* [Diagrama de Domínio]()
+* [Diagrama de Domínio](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Diagrama-de-Dom%C3%ADnio)
