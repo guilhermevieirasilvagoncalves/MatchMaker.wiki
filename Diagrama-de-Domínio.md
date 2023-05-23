@@ -6,7 +6,7 @@ Diagrama de Domínio
 
 | Classes | Descrição |
 | :-: | :-: |
-| Agendamento | |
+| Agendamento |  |
 | Cliente | |
 | Confirmação | |
 | Horário | |
