@@ -1,4 +1,4 @@
-Diagrama de Domínio
+# Diagrama de Domínio
 
 ![Diagrama](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/79611160/25d83c45-3f0a-4716-b543-410e83868524)
 
