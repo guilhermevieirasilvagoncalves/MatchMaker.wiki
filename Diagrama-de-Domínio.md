@@ -4,23 +4,23 @@ Diagrama de Domínio
 
 # Dicionário de Domínio
 
-## Classes
-
 ***
 
-### Agendamento
+## Agendamento
+
+A classe de Agendamento representa a reserva de uma quadra esportiva para aluguel. Essa classe descreve as informações essenciais relacionadas a um agendamento, como o horário, a data, a duração e o estado do agendamento.
 
 | Atributos | Descrição |
 | --- | --- |
-| Data |  |
-| Duração | |
-| Horário | |
-| ID | |
-| Horário |  |
+| Data | A data que o o aluguel irá acontecer |
+| Duração | O tempo determinado que o cliente poderá usar a Quadra |
+| Horário | O Horário para o início do aluguel |
+| ID | Identificador único para a comprovação do Agendamento |
+| Status | Estado do agendamento, podendo ser Pendente, Confirmado ou Cancelado |
 
 ***
 
-### Cliente
+## Cliente
 
 | Atributos | Descrição |
 | --- | --- |
@@ -29,7 +29,7 @@ Diagrama de Domínio
 
 ***
 
-### Confirmação
+## Confirmação
 
 | Atributos | Descrição |
 | --- | --- |
@@ -38,7 +38,7 @@ Diagrama de Domínio
 
 ***
 
-### Horário
+## Horário
 
 | Atributos | Descrição |
 | --- | --- |
@@ -48,7 +48,7 @@ Diagrama de Domínio
 
 ***
 
-### Pagamento
+## Pagamento
 
 | Atributos | Descrição |
 | --- | --- |
@@ -60,7 +60,7 @@ Diagrama de Domínio
 
 ***
 
-### Proprietário
+## Proprietário
 
 | Atributos | Descrição |
 | --- | --- |
@@ -69,7 +69,7 @@ Diagrama de Domínio
 
 ***
 
-### Quadra
+## Quadra
 
 | Atributos | Descrição |
 | --- | --- |
