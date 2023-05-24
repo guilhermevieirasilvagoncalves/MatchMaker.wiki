@@ -8,72 +8,75 @@ Diagrama de Domínio
 
 ## Agendamento
 
-A classe de Agendamento representa a reserva de uma quadra esportiva para aluguel. Essa classe descreve as informações essenciais relacionadas a um agendamento, como o horário, a data, a duração e o estado do agendamento.
+A classe de Agendamento representa a reserva de uma quadra esportiva para aluguel.
 
 | Atributos | Descrição |
 | --- | --- |
-| Data | A data que o o aluguel irá acontecer |
+| Data | A data que a reserva irá acontecer |
 | Duração | O tempo determinado que o cliente poderá usar a Quadra |
-| Horário | O Horário para o início do aluguel |
+| Horário | O Horário para o início da reserva |
 | ID | Identificador único para a comprovação do Agendamento |
-| Status | Estado do agendamento. Podendo ser Pendente, Confirmado ou Cancelado |
+| Status | Estado do Agendamento. Podendo ser Pendente, Confirmado ou Cancelado |
 
 ***
 
 ## Cliente
 
-| Atributos | Descrição |
-| --- | --- |
-| CPF | |
-| Nome | |
-
-***
-
-## Confirmação
+A classe Cliente representa um usuário ou pessoa que realiza o agendamento de uma quadra esportiva para aluguel.
 
 | Atributos | Descrição |
 | --- | --- |
-| Data | |
-| Hora | |
+| CPF | Identificador único do Cliente, sendo seu própria CPF |
+| Nome | Nome do Cliente |
 
 ***
 
 ## Horário
 
+A classe Horário representa um intervalo de tempo disponível para agendamento de uma quadra esportiva.
+
 | Atributos | Descrição |
 | --- | --- |
-| Data | |
-| Disponibilidade | |
-| Hora | |
+| Data | A data que o Horário está disponível |
+| Disponibilidade | Disponibilidade do Horário. Se aquele Horário está disponível para ser reservado |
+| Duração | Duração da reserva da Quadra |
 
 ***
 
 ## Pagamento
 
+A classe Pagamento representa o pagamento relacionado a um agendamento da reserva de quadra esportiva.
+
 | Atributos | Descrição |
 | --- | --- |
-| Data | |
-| Hora | |
-| ID | |
-| Método de Pagamento | |
-| Valor pago | |
+| Data | A data que o Pagamento foi realizado |
+| Hora | A Hora que o Pagamento foi realizado |
+| ID | Identificador único do Pagamento |
+| Método de Pagamento | Método do Pagamento. Podendo ser Crédito, Débito ou outro |
+| Status | Estado do Pagamento. Podendo estar Confirmado, Pendente ou Cancelado |
+| Valor pago | Valor cobrado no Agendamento da reserva da Quadra |
 
 ***
 
 ## Proprietário
 
+A classe Proprietário representa o proprietário ou administrador do estabelecimento que disponibiliza as quadras esportivas para aluguel.
+
 | Atributos | Descrição |
 | --- | --- |
-| CNPJ | |
-| Nome | |
+| CNPJ | Identificador único do Proprietário. É utilizado o CNPJ de sua propriedade |
+| Nome | O Nome do Proprietário |
 
 ***
 
 ## Quadra
 
+A classe Quadra representa uma quadra esportiva disponível para aluguel.
+
 | Atributos | Descrição |
 | --- | --- |
-| Endereço | |
-| Esporte | |
-| Nome | |
+| Disponibilidade | Identifica se a Quadra está disponível para o Agendamento ou não |
+| Endereço | Endereço da Quadra |
+| Esporte | Modalidade esportiva da Quadra |
+| Nome | Nome da Quadra |
 
