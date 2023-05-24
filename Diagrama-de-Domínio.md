@@ -16,7 +16,7 @@ A classe de Agendamento representa a reserva de uma quadra esportiva para alugue
 | Duração | O tempo determinado que o cliente poderá usar a Quadra |
 | Horário | O Horário para o início do aluguel |
 | ID | Identificador único para a comprovação do Agendamento |
-| Status | Estado do agendamento, podendo ser Pendente, Confirmado ou Cancelado |
+| Status | Estado do agendamento. Podendo ser Pendente, Confirmado ou Cancelado |
 
 ***
 
