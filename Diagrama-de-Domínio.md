@@ -1,6 +1,6 @@
 # Diagrama de Domínio
 
-![Diagrama](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/79611160/25d83c45-3f0a-4716-b543-410e83868524)
+![Diagrama](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/assets/79611160/66561d4f-5c56-4542-a0b9-dc9b10f75c2b)
 
 # Dicionário de Domínio
 
