@@ -4,7 +4,7 @@ Fluxo Principal:
 
 ***
 
-Nenhum
+- Ser um proprietário com CNPJ da Quadra Cadastrado no sistema
 
 # Fluxo Principal
 
