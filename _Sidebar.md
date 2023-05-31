@@ -18,7 +18,7 @@
 
 * [📓Dicionário de Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Dicion%C3%A1rio-de-Casos-de-Uso)
 * [📝Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Casos-de-Uso)
-* [Sequencia de Casos de Uso](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Sequencia-de-Casos-de-Uso)
+* [Sequencia de Casos de Uso | Informa Horários](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Sequencia-de-Casos-de-Uso-%7C-Informa-Hor%C3%A1rios)
 
 ***
 
@@ -29,4 +29,4 @@
 
 ***
 
-* [Diagrama de Domínio | Informa Horários ](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Sequencia-de-Casos-de-Uso-%7C-Informa-Hor%C3%A1rios)
+* [Diagrama de Domínio](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Sequencia-de-Casos-de-Uso-%7C-Informa-Hor%C3%A1rios)
