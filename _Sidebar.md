@@ -29,4 +29,4 @@
 
 ***
 
-* [Diagrama de Domínio](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Sequencia-de-Casos-de-Uso-%7C-Informa-Hor%C3%A1rios)
+* [Diagrama de Domínio](https://github.com/guilhermevieirasilvagoncalves/MatchMaker/wiki/Diagrama-de-Dom%C3%ADnio)
