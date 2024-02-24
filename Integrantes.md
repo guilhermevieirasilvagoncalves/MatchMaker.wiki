@@ -5,7 +5,7 @@
 
 ___
 
-## Kenzo Sugai (Líder do Projeto)
+## Kenzo Sugai
 Estudante de ciência da computação pela FEI com grandes interesses em áreas como Data Science, Engenharia de Software e Algoritmos. Vencedor da Regional da Maratona de Programação pela FEI em 2022. Engajado com as possibilidades oferecidas pela tecnologia e pela computação, Tendo o principal foco de interesse em aprendizagem de máquina e arquitetura de software.
 
 ## Guilherme Vieira 
