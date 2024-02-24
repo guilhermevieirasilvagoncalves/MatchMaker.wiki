@@ -4,11 +4,12 @@
 22.121.025-5 | 22.121.005-7 | 22.121.004-0
 
 ___
-## Guilherme Vieira 
-Atualmente, é graduando em Ciência da Computação no Centro Universitário FEI (2021 - 2024). Participou do Projeto Maratona de Programação no Centro Universitário FEI como monitor, auxiliando alunos na aprendizagem de programação avançada e competitiva, junto de sua equipe, venceu a etapa regional da Maratona de Programação e se classificou para a Final Brasileira. Hodiernamente, é bolsista de Iniciação Cientifica pela FAPESP, desenvolvendo novas metodologias para o uso da tecnologia na área médica. Também, é integrante do VR-FEI, um projeto de extensão que foca no desenvolvimento de aplicações e tecnologias utilizando a realidade aumentada e virtual. Suas principais linhas de pesquisa são: Inteligência Artificial, Visão Computacional, Aprendizado de Máquina, Realidade Virtual e Aumentada.
 
-## Kenzo Sugai
+## Kenzo Sugai (Líder do Projeto)
 Estudante de ciência da computação pela FEI com grandes interesses em áreas como Data Science, Engenharia de Software e Algoritmos. Vencedor da Regional da Maratona de Programação pela FEI em 2022. Engajado com as possibilidades oferecidas pela tecnologia e pela computação, Tendo o principal foco de interesse em aprendizagem de máquina e arquitetura de software.
+
+## Guilherme Vieira 
+Como estudante de Ciência da Computação, sou apaixonado por tecnologia, programação e estatística. Atualmente sou estagiário de politicas de cobrança no Banco Safra, onde desenvolvo estudos, análises, criação de politicas e acompanhamentos de perfomance da financeira. Na graduação fui monitor do Projeto Maratona de Programação, pude auxiliar outros alunos a aprimorar suas habilidades em programação competitiva e avançada. Também concluí uma bolsa de Iniciação Científica pela FAPESP, onde desenvolvi metodologias para o uso da tecnologia na área médica. 
 
 ## João Lucas
 Estudante no 5° semestre de ciência da computação na FEI, Engenheiro de Software Júnior na Pagbank Pagseguro.
